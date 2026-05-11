@@ -1,0 +1,113 @@
+.world {
+    border: 1px solid black;
+    border-collapse: collapse;
+    margin: 80px auto 20px auto;  /* ← добавляем отступ сверху */
+    position: relative;           /* ← убираем absolute */
+    top: auto;
+    left: auto;
+    transform: none;
+}
+
+td {
+    border: 1px solid black;
+}
+
+.cell {
+    padding: 5px;
+    background: whitesmoke;
+    width: 30px;
+    height: 30px;
+}
+
+.living-cell {
+    background: lightgreen;
+}
+
+.dead-cell {
+    background: darkred;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Стиль для счётчика */
+.counter {
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-family: "Book Antiqua", "Arial";
+    background: aliceblue;
+    font-size: 30px;
+    font-weight: bold;
+    border: 2px solid indigo;
+    border-radius: 20px;
+    text-align: center;
+    display: inline-block;
+}
+
+/* Контейнер для кнопок */
+.buttons {
+    margin: 20px auto;
+    text-align: center;
+}
+
+/* Кнопки — убираем absolute */
+.home, .refresh {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    display: inline-block;
+    margin: 0 10px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 6px 12px;
+    margin-bottom: 0;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.42857143;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    cursor: pointer;
+    background-image: none;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+.btn-primary {
+    color: #fff;
+    background-color: #337ab7;
+    border-color: #2e6da4;
+}
+
+.btn-primary:hover {
+    background-color: #286090;
+}
+
+.btn-info {
+    color: #fff;
+    background-color: #5bc0de;
+    border-color: #46b8da;
+}
+
+.btn-info:hover {
+    background-color: #31b0d5;
+}
+
+.btn-warning {
+    color: #fff;
+    background-color: #f0ad4e;
+    border-color: #eea236;
+}
+
+.btn-warning:hover {
+    background-color: #ec971f;
+}
